@@ -1,0 +1,136 @@
+/* ======================================
+   CSS Variables (Custom Properties)
+======================================== */
+:root {
+    --purple-main: #8000ff;
+    --purple-dark: #6600cc;
+    --purple-light: #f1edff;
+    --white: #fff;
+    --gray-light: #e9e9f1;
+    --footer-bg-start: #0c1424;
+    --footer-bg-end: #050b16;
+    --footer-text: #b9c2d0;
+    --hover-transition: 0.3s ease;
+    --border-radius: 0.5rem;
+}
+
+/* ======================================
+   Text Utilities
+======================================== */
+.text-purple {
+    color: var(--purple-main) !important;
+}
+
+/* ======================================
+   Background Utilities
+======================================== */
+.bg-purple {
+    background-color: var(--purple-main) !important;
+    color: var(--white);
+}
+
+.bg-light {
+    background-color: var(--purple-light) !important;
+}
+
+/* ======================================
+   Button Components
+======================================== */
+.btn-purple,
+.btn-primary {
+    background-color: var(--purple-main);
+    color: var(--white);
+    border: none;
+    transition: var(--hover-transition);
+}
+
+.btn-purple:hover,
+.btn-primary:hover {
+    background-color: var(--white);
+    color: var(--purple-main);
+    border: 2px solid var(--purple-main);
+}
+
+.btn-outline-primary {
+    color: var(--purple-main);
+    border-color: var(--purple-main);
+    transition: var(--hover-transition);
+}
+
+.btn-outline-primary:hover {
+    color: var(--white);
+    background-color: var(--purple-main);
+    border-color: var(--purple-main);
+}
+
+/* ======================================
+   Navigation
+======================================== */
+.nav-link:hover {
+    color: #8a63ff !important;
+    font-weight: 600;
+}
+
+/* ======================================
+   Card Components
+======================================== */
+.card img {
+    transition: transform var(--hover-transition);
+}
+
+.card img:hover {
+    transform: scale(1.05);
+}
+
+/* ======================================
+   Table Components
+======================================== */
+.table {
+    border-collapse: separate;
+    border-spacing: 0;
+    font-size: 1.1rem;
+}
+
+.table th,
+.table td {
+    padding: 1rem 1.5rem;
+    border-color: var(--gray-light);
+}
+
+/* First column specific styles */
+.table th.text-start,
+.table td.text-start {
+    min-width: 180px;
+    text-align: left;
+}
+
+/* Other columns specific styles */
+.table th:not(.text-start),
+.table td:not(.text-start) {
+    min-width: 140px;
+}
+
+/* Remove bottom border from last row */
+.table tbody tr:last-child td {
+    border-bottom: none !important;
+}
+
+/* Optional: Add border radius to specific table corners */
+.table th:first-child {
+    border-top-left-radius: var(--border-radius);
+}
+
+.table th:last-child {
+    border-top-right-radius: var(--border-radius);
+}
+
+/* ======================================
+   Footer (if you want to keep it organized)
+======================================== */
+.footer-gradient {
+    background: linear-gradient(to bottom, var(--footer-bg-start), var(--footer-bg-end));
+}
+
+.footer-text {
+    color: var(--footer-text);
+}
