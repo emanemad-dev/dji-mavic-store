@@ -23,4 +23,4 @@ A modern, responsive e-commerce website for showcasing and selling the DJI Mavic
 ## 🚀 Live Demo
 
 👉 **Demo Link:** 
-(https://sweet-souffle-341a26.netlify.app/)
+(https://jocular-kleicha-0fa656.netlify.app/)
